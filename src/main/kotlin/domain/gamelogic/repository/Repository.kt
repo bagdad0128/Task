@@ -1,4 +1,5 @@
 package domain.gamelogic.repository
 
-class Repository {
+class repository() {
+
 }

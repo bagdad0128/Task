@@ -1,4 +1,11 @@
 package domain.gamelogic.service
 
-class Service {
+import domain.gamelogic.repository.Repository
+import org.springframework.stereotype.Service
+
+@Service
+class Service(var repository: Repository) {
+    fun join(request){
+
+    }
 }
