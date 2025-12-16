@@ -1,4 +1,4 @@
-﻿package domain.createPlayer.dto
+﻿package common
 
 class Vector2 {
     var x: Float = 0f
